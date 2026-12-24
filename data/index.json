@@ -247,5 +247,23 @@
     "readTime": 12,
     "prevId": "supplyside-global-2026-evaluation",
     "nextId": null
+  },
+  {
+    "id": "interpack-china-2027",
+    "title": "interpack China 2027 包装世界（上海）博览会参展价值评估",
+    "category": "展会评估",
+    "date": "2026-12-24",
+    "readTime": 9,
+    "prevId": null,
+    "nextId": "tokyo-pack-2028"
+  },
+  {
+    "id": "tokyo-pack-2028",
+    "title": "TOKYO PACK 2028 东京国际包装展参展价值评估",
+    "category": "展会评估",
+    "date": "2026-12-24",
+    "readTime": 9,
+    "prevId": "interpack-china-2027",
+    "nextId": null
   }
 ]
